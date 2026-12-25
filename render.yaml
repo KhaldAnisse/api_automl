@@ -5,7 +5,7 @@ services:
     plan: free
     healthCheckPath: /health
     envVars:
-      - key: DATABASE_URL
+      - key: "postgresql://neondb_owner:npg_J59qEfKGyvIF@ep-mute-wildflower-bm9abp29-pooler.c-18.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
         sync: false
       - key: "rnd_kqnn6UALWffEhud3RHmA8SPii4LH"
         generateValue: true
