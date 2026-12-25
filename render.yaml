@@ -7,5 +7,5 @@ services:
     envVars:
       - key: DATABASE_URL
         sync: false
-      - key: API_KEY
+      - key: "rnd_kqnn6UALWffEhud3RHmA8SPii4LH"
         generateValue: true
